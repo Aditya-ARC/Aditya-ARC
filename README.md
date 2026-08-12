@@ -1,6 +1,6 @@
 # Hi 👋, I'm Aditya Chitnis
 
-🔧 Data Engineer | MS @ CSULB | Prev @ Mercedes-Benz & Blue Shield of California  
+🔧 Data Engineer | MS @ CSULB | Prev @Blue Shield of California  
 🚀 I build scalable data pipelines, model clean architectures, and turn raw data into business-ready insights.
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-Data%20Analyst-yellow?logo=powerbi&logoColor=white)
